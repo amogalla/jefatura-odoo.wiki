@@ -6,6 +6,6 @@ Del mismo modo, en el menú 'Alumnos', vemos los alumnos matriculados:
 
 ![Vista alumnos](https://raw.githubusercontent.com/amogalla/jefatura-odoo/main/imagenes/alumnos_formulario.png)
 
-Del mismo modo, podemos ver la lista de cursos, asignaturas o amonestaciones registradas. Este es el caso de las amonestaciones:
+Igualmente, podemos ver la lista de cursos, asignaturas o amonestaciones registradas. Este es el caso de las amonestaciones:
 
 ![Vista amonestaciones](https://raw.githubusercontent.com/amogalla/jefatura-odoo/main/imagenes/amonestaciones_tree.png)
