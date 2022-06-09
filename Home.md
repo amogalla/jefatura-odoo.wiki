@@ -11,4 +11,4 @@ En esta wiki podrás acceder a toda la documentación necesaria para utilizar el
 
 5. [Creación de expulsiones desde Telegram](https://github.com/amogalla/jefatura-odoo/wiki/5.-Creaci%C3%B3n-de-expulsiones-desde-Telegram)
 
-6. [Generación de amonestaciones y expulsiones en PDF](https://github.com/amogalla/DI-Practica_5/wiki/4.-Manual-de-instalaci%C3%B3n)
+6. [Generación de amonestaciones y expulsiones en PDF](https://github.com/amogalla/jefatura-odoo/wiki/6.-Generaci%C3%B3n-de-amonestaciones-y-expulsiones-en-PDF)
